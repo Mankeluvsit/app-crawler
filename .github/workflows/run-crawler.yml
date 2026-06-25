@@ -21,11 +21,11 @@ jobs:
       cache-key: crawler-cache-new
 
     steps:
-    - uses: actions/checkout@v6
+    - uses: actions/checkout@v7
       with:
         repository: thepbone/app-crawler
 
-    - uses: actions/checkout@v6
+    - uses: actions/checkout@v7
       with:
         repository: thepbone/awesome-shizuku
         path: './list'
